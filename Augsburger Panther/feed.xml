@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Fri, 27 Nov 2026 22:10:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:11:13 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>AEV feiert Comeback-Sieg in Iserlohn</title>
-      <link>https://www.aev-panther.de/artikel/aev-feiert-comeback-sieg-in-iserlohn/01a0d4da-3bee-7890-9df3-3a2f928d22d6</link>
-      <description>Die Augsburger Panther haben im dritten Spiel der Saison 2026-27 in der PENNY DEL den zweiten Sieg gefeiert. Bei den Iserlohn Roosters machte der AEV ein zwischenzeitliches 0:2 wett und siegte am Ende…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/aev-feiert-comeback-sieg-in-iserlohn/01a0d4da-3bee-7890-9df3-3a2f928d22d6</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a0d4da-3bee-7890-9df3-3a2f928d22d6.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 24 Sep 2026 22:11:00 +0200</pubDate>
-    </item>
     <item>
       <title>Panther erwarten die Kölner Haie</title>
       <link>https://www.aev-panther.de/artikel/panther-erwarten-die-koelner-haie/01a0d81b-e7ed-71e0-889d-b1aa61f5368d</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/pleite-gegen-den-meister/01a21ed9-5150-7822-8655-2e8d66e0d6c5</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a21ed9-5150-7822-8655-2e8d66e0d6c5.jpg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 27 Nov 2026 22:19:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>AEV holt drei Punkte in Mannheim</title>
+      <link>https://www.aev-panther.de/artikel/aev-holt-drei-punkte-in-mannheim/01a22800-7765-7a2a-93d8-18015eae2678</link>
+      <description>Die Augsburger Panther haben nach der Heimniederlage am Freitag gegen die Eisbären Berlin in der PENNY DEL direkt zurück in die Spur gefunden und feierten einen 3:1-Sieg bei den Adler Mannheim. Die Tr…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/aev-holt-drei-punkte-in-mannheim/01a22800-7765-7a2a-93d8-18015eae2678</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a22800-7765-7a2a-93d8-18015eae2678.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 29 Nov 2026 17:08:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
