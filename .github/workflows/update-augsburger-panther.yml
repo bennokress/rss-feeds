@@ -20,7 +20,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # A personal token, so the push below runs as the repository admin
           # and passes the ruleset on main, which GITHUB_TOKEN cannot.
