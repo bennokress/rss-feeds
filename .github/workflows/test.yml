@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # Same Python version and install command as the feed workflows, so a
       # Renovate pull request that bumps them is checked with the new values.
