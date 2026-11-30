@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:11:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:12:56 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Panther erwarten die Kölner Haie</title>
-      <link>https://www.aev-panther.de/artikel/panther-erwarten-die-koelner-haie/01a0d81b-e7ed-71e0-889d-b1aa61f5368d</link>
-      <description>Mit dem Rückenwind von zwei Siegen greifen die Augsburger Panther am Sonntagnachmittag wieder an. In der Partie des 4. Spieltags sind um 16:30 Uhr die Kölner Haie zu Gast im Curt-Frenzel-Stadion.</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-erwarten-die-koelner-haie/01a0d81b-e7ed-71e0-889d-b1aa61f5368d</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a0d81b-e7ed-71e0-889d-b1aa61f5368d.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 27 Sep 2026 08:30:00 +0200</pubDate>
-    </item>
     <item>
       <title>AEV verliert Zehn-Tore-Spektakel</title>
       <link>https://www.aev-panther.de/artikel/aev-verliert-zehn-tore-spektakel/01a0e3bc-f1d1-7b0b-9df2-bffec0ce77b3</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/aev-holt-drei-punkte-in-mannheim/01a22800-7765-7a2a-93d8-18015eae2678</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a22800-7765-7a2a-93d8-18015eae2678.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 29 Nov 2026 17:08:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>PENNY DEL verhängt Bewährungsstrafe gegen Panther</title>
+      <link>https://www.aev-panther.de/artikel/penny-del-verhaengt-bewaehrungsstrafe-gegen-panther/01a22cce-d46f-7b66-b9a5-c305c958fc6f</link>
+      <description>Die Deutsche Eishockey Liga (PENNY DEL) hat die Augsburger Panther wegen der fehlerhaften Synchronisierung zwischen Videobeweis und Spieluhr bei der Partie am 20. November 2026 gegen die Nürnberg Ice …</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/penny-del-verhaengt-bewaehrungsstrafe-gegen-panther/01a22cce-d46f-7b66-b9a5-c305c958fc6f</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a22cce-d46f-7b66-b9a5-c305c958fc6f.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
