@@ -1,0 +1,42 @@
+name: run-tests
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Same Python version and install command as the feed workflows, so a
+      # Renovate pull request that bumps them is checked with the new values.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install --only-binary=lxml requests beautifulsoup4 feedgen
+
+      # Loads every scraper without running it: catches missing packages and
+      # syntax that the new Python version rejects, without network access.
+      - name: Import scrapers
+        run: |
+          python - <<'PY'
+          import importlib.util
+          import pathlib
+
+          for path in sorted(pathlib.Path(".").glob("*/scraper.py")):
+              spec = importlib.util.spec_from_file_location("scraper", path)
+              module = importlib.util.module_from_spec(spec)
+              spec.loader.exec_module(module)
+              assert callable(module.main), f"{path} has no main()"
+              print(f"OK  {path}")
+          PY
