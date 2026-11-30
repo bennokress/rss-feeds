@@ -28,7 +28,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4 feedgen
+        run: pip install --only-binary=lxml requests beautifulsoup4 feedgen
 
       - name: Update Homey App Store - New Apps feed
         id: scraper
