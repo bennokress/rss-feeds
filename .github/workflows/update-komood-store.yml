@@ -21,6 +21,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # A personal token, so the push below runs as the repository admin
+          # and passes the ruleset on main, which GITHUB_TOKEN cannot.
+          token: ${{ secrets.FEED_PUSH_TOKEN }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
