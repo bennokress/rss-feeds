@@ -12,35 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 16:08:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:21:37 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>DREO (Community)</title>
-      <link>https://homey.app/a/be.dreocommunity</link>
-      <description>Every Dreo fan, heater and air treatment device in Homey.</description>
-      <author>noreply@homey.app (Danny van Soerland)</author>
-      <guid isPermaLink="false">https://homey.app/a/be.dreocommunity</guid>
-      <enclosure url="https://apps.homeycdn.net/app/be.dreocommunity/9/47f640d1-ffd8-48dc-9a8d-47ec1cf0a5e2/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 06 Nov 2026 13:12:07 +0100</pubDate>
-    </item>
-    <item>
-      <title>AMS reader</title>
-      <link>https://homey.app/a/com.fladby.amsleser</link>
-      <description>Your power use, live.</description>
-      <author>noreply@homey.app (Vegard Fladby)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.fladby.amsleser</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.fladby.amsleser/7/198708b5-8540-4c8e-ab06-934c79c7340c/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 06 Nov 2026 17:08:54 +0100</pubDate>
-    </item>
-    <item>
-      <title>House Guard</title>
-      <link>https://homey.app/a/no.husmodus</link>
-      <description>Automate your home with intrusion, fire and water alarms, locks and lights</description>
-      <author>noreply@homey.app (by NorthGuard Labs)</author>
-      <guid isPermaLink="false">https://homey.app/a/no.husmodus</guid>
-      <enclosure url="https://apps.homeycdn.net/app/no.husmodus/23/efc55d0f-3e26-472c-bd7d-f09277ae9484/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 06 Nov 2026 17:08:54 +0100</pubDate>
-    </item>
     <item>
       <title>Stookwijzer</title>
       <link>https://homey.app/a/nl.vyx.stookwijzer</link>
@@ -463,6 +436,33 @@
       <guid isPermaLink="false">https://homey.app/a/au.com.aritech.ats</guid>
       <enclosure url="https://apps.homeycdn.net/app/au.com.aritech.ats/4/66f39246-0e4d-4717-9755-361cf6318a33/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Fri, 27 Nov 2026 17:08:47 +0100</pubDate>
+    </item>
+    <item>
+      <title>Dru Fireplace</title>
+      <link>https://homey.app/a/nl.drufireplace</link>
+      <description>Light your gas fireplace safely with one slide</description>
+      <author>noreply@homey.app (Elmar Kouwenhoven)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.drufireplace</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 22:21:35 +0100</pubDate>
+    </item>
+    <item>
+      <title>HomeBar</title>
+      <link>https://homey.app/a/be.titansofindustry.homebar</link>
+      <description>Your home and your Mac, working as one.</description>
+      <author>noreply@homey.app (Tim Broddin)</author>
+      <guid isPermaLink="false">https://homey.app/a/be.titansofindustry.homebar</guid>
+      <enclosure url="https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 22:21:35 +0100</pubDate>
+    </item>
+    <item>
+      <title>Virtual Blinds</title>
+      <link>https://homey.app/a/com.virtualblinds</link>
+      <description>Combine two relays into one virtual controller</description>
+      <author>noreply@homey.app (Dmitrii M)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.virtualblinds</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 22:21:35 +0100</pubDate>
     </item>
   </channel>
 </rss>
