@@ -12,26 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:21:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:25:10 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Stookwijzer</title>
-      <link>https://homey.app/a/nl.vyx.stookwijzer</link>
-      <description>Know when it is better not to light a wood fire</description>
-      <author>noreply@homey.app (Nick Peters)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.vyx.stookwijzer</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.vyx.stookwijzer/3/7eeabc48-83fb-420c-af8e-7f83ac91e39d/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 06 Nov 2026 17:08:54 +0100</pubDate>
-    </item>
-    <item>
-      <title>Energy Flow</title>
-      <link>https://homey.app/a/com.mariomark.energyflow</link>
-      <description>See electricity, gas and solar energy come alive in one dashboard.</description>
-      <author>noreply@homey.app (Mark Moorlag)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.mariomark.energyflow</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.mariomark.energyflow/27/561b69e7-f821-4d5b-90ab-7fbc645b31bc/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 11:08:28 +0100</pubDate>
-    </item>
     <item>
       <title>Anycubic Connect</title>
       <link>https://homey.app/a/com.community.anycubicconnect</link>
@@ -463,6 +445,24 @@
       <guid isPermaLink="false">https://homey.app/a/com.virtualblinds</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Thu, 03 Dec 2026 22:21:35 +0100</pubDate>
+    </item>
+    <item>
+      <title>Doorcy</title>
+      <link>https://homey.app/a/nl.doorcy</link>
+      <description>Let your Doorcy installation work together with your smart home</description>
+      <author>noreply@homey.app (Rob Groenendaal)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.doorcy</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.doorcy/1/844a3159-5468-4b59-b746-7d7d449ff135/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 21:25:05 +0100</pubDate>
+    </item>
+    <item>
+      <title>Ablago</title>
+      <link>https://homey.app/a/app.ablago.clients.homey</link>
+      <description>New mail, to-dos and overdue items from Ablago, your self-hosted document filing</description>
+      <author>noreply@homey.app (Thomas Meissner)</author>
+      <guid isPermaLink="false">https://homey.app/a/app.ablago.clients.homey</guid>
+      <enclosure url="https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 04 Dec 2026 21:25:05 +0100</pubDate>
     </item>
   </channel>
 </rss>
