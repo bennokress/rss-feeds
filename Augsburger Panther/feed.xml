@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:07:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:43:01 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Panther feiern zweiten Heimsieg</title>
-      <link>https://www.aev-panther.de/artikel/panther-feiern-zweiten-heimsieg/01a0fd63-885b-7b83-bc32-fd03b188e665</link>
-      <description>Die Augsburger Panther haben im dritten Heimspiel der Saison 2026-27 in der PENNY DEL den zweiten Dreier gefeiert. Gegen die Wolfsburg Grizzlys siegte der AEV verdient mit 5:2. Die Treffer für die Pan…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-feiern-zweiten-heimsieg/01a0fd63-885b-7b83-bc32-fd03b188e665</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a0fd63-885b-7b83-bc32-fd03b188e665.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 02 Oct 2026 22:04:00 +0200</pubDate>
-    </item>
     <item>
       <title>Keine Punkte im Derby</title>
       <link>https://www.aev-panther.de/artikel/keine-punkte-im-derby/01a107d0-d422-737b-9826-b77dbeda9e0b</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/im-ausverkauften-cfs-derby-gegen-ingolstadt/01a23e01-a616-7110-932c-b65e42aab741</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a23e01-a616-7110-932c-b65e42aab741.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Nächster Derbysieg!</title>
+      <link>https://www.aev-panther.de/artikel/naechster-derbysieg/01a24c00-b217-7dcd-9919-9be030cc85f9</link>
+      <description>Die Augsburger Panther eilen in der PENNY DEL aktuell weiter von Sieg zu Sieg. Gegen den ERC Ingolstadt gab es den sechsten Sieg aus den vergangenen sieben Partien und den dritten Dreier in Serie. Geg…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/naechster-derbysieg/01a24c00-b217-7dcd-9919-9be030cc85f9</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a24c00-b217-7dcd-9919-9be030cc85f9.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 06 Dec 2026 17:04:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
