@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:25:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:07:11 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Am Freitagabend gegen die Grizzlys Wolfsburg</title>
-      <link>https://www.aev-panther.de/artikel/am-freitagabend-gegen-die-grizzlys-wolfsburg/01a0f757-a3f1-7a58-bf09-0d2ef7467a7b</link>
-      <description>Für die Augsburger Panther steht das erste Freitagabend-Heimspiel der noch jungen PENNY DEL-Hauptrunde 2026-27 auf dem Plan. Um 19:30 Uhr kommt es im Curt-Frenzel-Stadion zum Duell mit den Grizzlys au…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/am-freitagabend-gegen-die-grizzlys-wolfsburg/01a0f757-a3f1-7a58-bf09-0d2ef7467a7b</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a0f757-a3f1-7a58-bf09-0d2ef7467a7b.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 02 Oct 2026 08:30:00 +0200</pubDate>
-    </item>
     <item>
       <title>Panther feiern zweiten Heimsieg</title>
       <link>https://www.aev-panther.de/artikel/panther-feiern-zweiten-heimsieg/01a0fd63-885b-7b83-bc32-fd03b188e665</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-ziehen-an-straubing-vorbei/01a23d88-63e4-75be-8bba-24130fa2f76d</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a23d88-63e4-75be-8bba-24130fa2f76d.jpg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 03 Dec 2026 22:17:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Im ausverkauften CFS: Derby gegen Ingolstadt</title>
+      <link>https://www.aev-panther.de/artikel/im-ausverkauften-cfs-derby-gegen-ingolstadt/01a23e01-a616-7110-932c-b65e42aab741</link>
+      <description>Derbyzeit in Augsburg! Am Sonntagnachmittag empfangen die Panther den ERC Ingolstadt, Spielbeginn im ausverkauften Curt-Frenzel-Stadion ist um 14:00 Uhr.</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/im-ausverkauften-cfs-derby-gegen-ingolstadt/01a23e01-a616-7110-932c-b65e42aab741</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a23e01-a616-7110-932c-b65e42aab741.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
