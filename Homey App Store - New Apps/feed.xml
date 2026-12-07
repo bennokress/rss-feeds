@@ -12,44 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:25:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:46:30 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Anycubic Connect</title>
-      <link>https://homey.app/a/com.community.anycubicconnect</link>
-      <description>Monitor compatible Anycubic Kobra printers over your local network.</description>
-      <author>noreply@homey.app (Maurice Vd waarsenburg)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.community.anycubicconnect</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.community.anycubicconnect/5/97549e18-a1d1-4fe4-94a6-14094c18dc07/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 17:09:15 +0100</pubDate>
-    </item>
-    <item>
-      <title>Bekendmakingen NL</title>
-      <link>https://homey.app/a/com.patrick.bekendmakingennl</link>
-      <description>Discover what is officially published around the places that matter to you.</description>
-      <author>noreply@homey.app (Patrick Blijie)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.patrick.bekendmakingennl</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.patrick.bekendmakingennl/1/8e0f1000-bb0b-4284-9938-aad7e19197be/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 17:09:15 +0100</pubDate>
-    </item>
-    <item>
-      <title>Homematic HCU</title>
-      <link>https://homey.app/a/digital.o1.homematic-hcu</link>
-      <description>Finally, Homematic IP seamlessly in Homey.</description>
-      <author>noreply@homey.app (Mario Kempter)</author>
-      <guid isPermaLink="false">https://homey.app/a/digital.o1.homematic-hcu</guid>
-      <enclosure url="https://apps.homeycdn.net/app/digital.o1.homematic-hcu/2/51d8fa41-e7b4-414b-a764-40f569725c7f/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 17:09:15 +0100</pubDate>
-    </item>
-    <item>
-      <title>Fuel Prices</title>
-      <link>https://homey.app/a/nl.jeffreydebruijn.fuelprices</link>
-      <description>Shows the cheapest fuel prices and stations near you.</description>
-      <author>noreply@homey.app (JdeB Web Solutions)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.jeffreydebruijn.fuelprices</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.jeffreydebruijn.fuelprices/1/b3f43065-7b57-4dc1-b2f3-5b8042108b1a/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 17:09:15 +0100</pubDate>
-    </item>
     <item>
       <title>B-Care Baby Monitor</title>
       <link>https://homey.app/a/nl.bcare.moon.unofficial</link>
@@ -463,6 +427,42 @@
       <guid isPermaLink="false">https://homey.app/a/app.ablago.clients.homey</guid>
       <enclosure url="https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/assets/images/large.jpg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 04 Dec 2026 21:25:05 +0100</pubDate>
+    </item>
+    <item>
+      <title>Anker SOLIX Power Stations</title>
+      <link>https://homey.app/a/com.solix.powerstation</link>
+      <description>Keep an eye on your power station and let your Flows switch its outputs.</description>
+      <author>noreply@homey.app (Michel Helsdingen)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.solix.powerstation</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.solix.powerstation/2/6a43dbe1-2b6a-4626-b22d-7c4218245816/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
+    </item>
+    <item>
+      <title>Meritwatt EMS Planner</title>
+      <link>https://homey.app/a/org.meritwatt.ems.planner</link>
+      <description>Plans your battery, EV charger, solar and heat pump around the cheapest energy</description>
+      <author>noreply@homey.app (Merit Watt)</author>
+      <guid isPermaLink="false">https://homey.app/a/org.meritwatt.ems.planner</guid>
+      <enclosure url="https://apps.homeycdn.net/app/org.meritwatt.ems.planner/4/3fda7949-30aa-45f2-b771-49eb3fd128a7/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
+    </item>
+    <item>
+      <title>Ziggo Next</title>
+      <link>https://homey.app/a/nl.koos.ziggonextpoc</link>
+      <description>Bring your television routine into your Flows.</description>
+      <author>noreply@homey.app (Koos Slachter)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.koos.ziggonextpoc</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.koos.ziggonextpoc/3/3ed3d570-f119-4a36-88d1-ace95b3dd65e/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
+    </item>
+    <item>
+      <title>Home Connect (Local)</title>
+      <link>https://homey.app/a/codes.lucasvdh.homeconnect</link>
+      <description>Keep your Bosch and Siemens appliances connected, even without the cloud</description>
+      <author>noreply@homey.app (Lucas van der Have)</author>
+      <guid isPermaLink="false">https://homey.app/a/codes.lucasvdh.homeconnect</guid>
+      <enclosure url="https://apps.homeycdn.net/app/codes.lucasvdh.homeconnect/8/a0c67f42-26fe-41e2-8e46-33d04088953f/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
     </item>
   </channel>
 </rss>
