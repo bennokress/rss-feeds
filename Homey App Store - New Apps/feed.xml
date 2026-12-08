@@ -12,17 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:50:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:46:54 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>App Cleaner</title>
-      <link>https://homey.app/a/com.byluto.appcleaner</link>
-      <description>Shows which installed apps are running but unused.</description>
-      <author>noreply@homey.app (MR Luto)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.byluto.appcleaner</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.byluto.appcleaner/2/86418315-af11-4c2a-b630-85078d5394ae/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 21:07:56 +0100</pubDate>
-    </item>
     <item>
       <title>Ozonos</title>
       <link>https://homey.app/a/com.ozonos.aircleaner</link>
@@ -463,6 +454,15 @@
       <guid isPermaLink="false">https://homey.app/a/com.andresensoft.zendureclassic</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.andresensoft.zendureclassic/2/727ec158-1b6f-4325-a015-a1b70e59ac1d/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Tue, 08 Dec 2026 05:50:20 +0100</pubDate>
+    </item>
+    <item>
+      <title>Naviclim</title>
+      <link>https://homey.app/a/be.lukdg.naviclim</link>
+      <description>Perfect comfort in every room, all year round</description>
+      <author>noreply@homey.app (Luk De Groote)</author>
+      <guid isPermaLink="false">https://homey.app/a/be.lukdg.naviclim</guid>
+      <enclosure url="https://apps.homeycdn.net/app/be.lukdg.naviclim/5/652a0473-7fd8-4104-8329-028d8f6de1ab/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 08 Dec 2026 18:46:54 +0100</pubDate>
     </item>
   </channel>
 </rss>
