@@ -12,26 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:46:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:50:22 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>B-Care Baby Monitor</title>
-      <link>https://homey.app/a/nl.bcare.moon.unofficial</link>
-      <description>Know the moment your little one wakes up</description>
-      <author>noreply@homey.app (Jan Harm Veenstra)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.bcare.moon.unofficial</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.bcare.moon.unofficial/1/2a5a54f5-b4b6-4fb8-af35-2b177f4ae2fd/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 17:09:15 +0100</pubDate>
-    </item>
-    <item>
-      <title>F-linX Garage Door</title>
-      <link>https://homey.app/a/com.flinx.garage</link>
-      <description>Know your garage door is closed, wherever you are.</description>
-      <author>noreply@homey.app (JanosKevin Bakacs)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.flinx.garage</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.flinx.garage/2/b8748dd1-9cdf-4340-b33a-726edc92defb/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 09 Nov 2026 17:09:15 +0100</pubDate>
-    </item>
     <item>
       <title>App Cleaner</title>
       <link>https://homey.app/a/com.byluto.appcleaner</link>
@@ -463,6 +445,24 @@
       <guid isPermaLink="false">https://homey.app/a/codes.lucasvdh.homeconnect</guid>
       <enclosure url="https://apps.homeycdn.net/app/codes.lucasvdh.homeconnect/8/a0c67f42-26fe-41e2-8e46-33d04088953f/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
+    </item>
+    <item>
+      <title>ClimaWise</title>
+      <link>https://homey.app/a/com.roypedrinis.climawise</link>
+      <description>Comfortable rooms, gentle heat pumps and smarter energy use.</description>
+      <author>noreply@homey.app (Roy PEDRINIS)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.climawise</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.climawise/2/4ec450d6-4afa-4f17-a0d2-6c0e9866586a/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 08 Dec 2026 05:50:20 +0100</pubDate>
+    </item>
+    <item>
+      <title>Zendure Classic</title>
+      <link>https://homey.app/a/com.andresensoft.zendureclassic</link>
+      <description>Follow your sunshine from panel to battery to home</description>
+      <author>noreply@homey.app (Lars Andresen)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.andresensoft.zendureclassic</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.andresensoft.zendureclassic/2/727ec158-1b6f-4325-a015-a1b70e59ac1d/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 08 Dec 2026 05:50:20 +0100</pubDate>
     </item>
   </channel>
 </rss>
