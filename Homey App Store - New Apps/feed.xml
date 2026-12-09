@@ -12,26 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:46:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:41:05 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Ozonos</title>
-      <link>https://homey.app/a/com.ozonos.aircleaner</link>
-      <description>Pure air. Reimagined.</description>
-      <author>noreply@homey.app (Danee de Kruyff)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.ozonos.aircleaner</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.ozonos.aircleaner/5/3c914d85-9b2f-420a-aedc-d07447454c7a/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 10 Nov 2026 13:11:42 +0100</pubDate>
-    </item>
-    <item>
-      <title>Tiledash</title>
-      <link>https://homey.app/a/app.tiledash</link>
-      <description>Your dashboards start flows, and flows change your tiles.</description>
-      <author>noreply@homey.app (Wim Haanstra)</author>
-      <guid isPermaLink="false">https://homey.app/a/app.tiledash</guid>
-      <enclosure url="https://apps.homeycdn.net/app/app.tiledash/4/937913b7-628c-4316-a92a-186245a2bf37/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 11 Nov 2026 17:09:11 +0100</pubDate>
-    </item>
     <item>
       <title>UteamUP</title>
       <link>https://homey.app/a/com.uteamup</link>
@@ -463,6 +445,24 @@
       <guid isPermaLink="false">https://homey.app/a/be.lukdg.naviclim</guid>
       <enclosure url="https://apps.homeycdn.net/app/be.lukdg.naviclim/5/652a0473-7fd8-4104-8329-028d8f6de1ab/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Tue, 08 Dec 2026 18:46:54 +0100</pubDate>
+    </item>
+    <item>
+      <title>ShadeWise</title>
+      <link>https://homey.app/a/com.roypedrinis.sunshade</link>
+      <description>Smart blinds that follow the sun, the heat and the forecast</description>
+      <author>noreply@homey.app (Roy PEDRINIS)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.sunshade</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 09 Dec 2026 18:41:01 +0100</pubDate>
+    </item>
+    <item>
+      <title>GardenWise</title>
+      <link>https://homey.app/a/com.roypedrinis.gardenwise</link>
+      <description>Water your garden only when it really needs it</description>
+      <author>noreply@homey.app (Roy PEDRINIS)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.gardenwise</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 09 Dec 2026 18:41:01 +0100</pubDate>
     </item>
   </channel>
 </rss>
