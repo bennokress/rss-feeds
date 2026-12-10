@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:43:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:28:34 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Keine Punkte im Derby</title>
-      <link>https://www.aev-panther.de/artikel/keine-punkte-im-derby/01a107d0-d422-737b-9826-b77dbeda9e0b</link>
-      <description>Die Augsburger Panther haben das erste Derby der laufenden Saison in der PENNY DEL beim EHC Red Bull München verloren. Trotz einer über weite Strecken ansprechenden Leistung unterlag der AEV mit 2:4. …</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/keine-punkte-im-derby/01a107d0-d422-737b-9826-b77dbeda9e0b</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a107d0-d422-737b-9826-b77dbeda9e0b.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 04 Oct 2026 21:50:00 +0200</pubDate>
-    </item>
     <item>
       <title>Liron Pellizzari für Regensburg spielberechtigt</title>
       <link>https://www.aev-panther.de/artikel/liron-pellizzari-fuer-regensburg-spielberechtigt/01a11b3a-706d-7bc4-abbd-8e6537062791</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/naechster-derbysieg/01a24c00-b217-7dcd-9919-9be030cc85f9</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a24c00-b217-7dcd-9919-9be030cc85f9.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 06 Dec 2026 17:04:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>AEV holt ganz späten Punkt in Frankfurt</title>
+      <link>https://www.aev-panther.de/artikel/aev-holt-ganz-spaeten-punkt-in-frankfurt/01a25c6f-ef7e-7d81-892f-a5ebfc0e291b</link>
+      <description>Die Augsburger Panther haben nach einer der schwächeren Vorstellungen der vergangenen Wochen bei den Löwen Frankfurt durch einen ganz späten Treffer von Alexander Blank (60.) immerhin einen Punkt geho…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/aev-holt-ganz-spaeten-punkt-in-frankfurt/01a25c6f-ef7e-7d81-892f-a5ebfc0e291b</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a25c6f-ef7e-7d81-892f-a5ebfc0e291b.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 09 Dec 2026 22:17:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
