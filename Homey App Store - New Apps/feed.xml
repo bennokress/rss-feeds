@@ -12,17 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:11:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:43:41 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Dashboard Alarm Keypad</title>
-      <link>https://homey.app/a/com.simon.dashboardalarmkeypad</link>
-      <description>Only the right code turns your alarm off.</description>
-      <author>noreply@homey.app (Simon Salvin)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.simon.dashboardalarmkeypad</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.simon.dashboardalarmkeypad/4/acb6b577-4455-42ce-a1ca-c568b2f4833b/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 12 Nov 2026 17:09:36 +0100</pubDate>
-    </item>
     <item>
       <title>Aroma-Link Diffuser</title>
       <link>https://homey.app/a/com.aroma-link</link>
@@ -463,6 +454,15 @@
       <guid isPermaLink="false">https://homey.app/a/com.risco.lightsys</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Fri, 11 Dec 2026 02:11:10 +0100</pubDate>
+    </item>
+    <item>
+      <title>BLE Body Scale</title>
+      <link>https://homey.app/a/io.github.timpan8.blebodyscale</link>
+      <description>Weight, body fat and trends from your Bluetooth bathroom scale</description>
+      <author>noreply@homey.app (Tim Lindberg)</author>
+      <guid isPermaLink="false">https://homey.app/a/io.github.timpan8.blebodyscale</guid>
+      <enclosure url="https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 11 Dec 2026 18:43:40 +0100</pubDate>
     </item>
   </channel>
 </rss>
