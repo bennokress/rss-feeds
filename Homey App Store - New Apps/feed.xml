@@ -12,35 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:41:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:11:12 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>UteamUP</title>
-      <link>https://homey.app/a/com.uteamup</link>
-      <description>Keep maintenance work in step with your home and building</description>
-      <author>noreply@homey.app (Gísli Guðmundsson)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.uteamup</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.uteamup/2/f54d2f84-1b39-4fe9-aabe-7815353d22be/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 11 Nov 2026 17:09:11 +0100</pubDate>
-    </item>
-    <item>
-      <title>Zenisun</title>
-      <link>https://homey.app/a/com.zenisun</link>
-      <description>Outdoor osmosis</description>
-      <author>noreply@homey.app (Roy PEDRINIS)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.zenisun</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.zenisun/1/f12d4119-84b1-4852-bcde-2b420606f249/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 12 Nov 2026 15:08:37 +0100</pubDate>
-    </item>
-    <item>
-      <title>Maintenance Monitor</title>
-      <link>https://homey.app/a/nl.jacobsen.maintenancemonitor</link>
-      <description>Keeps an eye on all maintenance in and around your home, and tells you when it's time.</description>
-      <author>noreply@homey.app (Sander Jacobsen)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.jacobsen.maintenancemonitor</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.jacobsen.maintenancemonitor/15/5a52f515-ce3b-435e-aa0c-a4eb8b4c6841/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 12 Nov 2026 15:08:37 +0100</pubDate>
-    </item>
     <item>
       <title>Dashboard Alarm Keypad</title>
       <link>https://homey.app/a/com.simon.dashboardalarmkeypad</link>
@@ -463,6 +436,33 @@
       <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.gardenwise</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/assets/images/large.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 09 Dec 2026 18:41:01 +0100</pubDate>
+    </item>
+    <item>
+      <title>Intuis Connect</title>
+      <link>https://homey.app/a/com.djp.intuisconnect</link>
+      <description>Bring room-by-room warmth to your routines</description>
+      <author>noreply@homey.app (JP D)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.djp.intuisconnect</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.djp.intuisconnect/2/5b842f29-5ca7-4579-8bd1-ca7c02567ad0/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 11 Dec 2026 02:11:10 +0100</pubDate>
+    </item>
+    <item>
+      <title>DUKA</title>
+      <link>https://homey.app/a/dk.hjohansen.duka</link>
+      <description>Fresh air, on your schedule.</description>
+      <author>noreply@homey.app (Søren Johansen)</author>
+      <guid isPermaLink="false">https://homey.app/a/dk.hjohansen.duka</guid>
+      <enclosure url="https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 11 Dec 2026 02:11:10 +0100</pubDate>
+    </item>
+    <item>
+      <title>RISCO LightSYS</title>
+      <link>https://homey.app/a/com.risco.lightsys</link>
+      <description>Your RISCO alarm, part of your smart home.</description>
+      <author>noreply@homey.app (Dawid Stryjewski)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.risco.lightsys</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.risco.lightsys/5/f2c8bf7d-be09-4fbb-aaad-e1921a161705/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 11 Dec 2026 02:11:10 +0100</pubDate>
     </item>
   </channel>
 </rss>
