@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:18:06 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Panther erwarten die Fischtown Pinguins im CFS</title>
-      <link>https://www.aev-panther.de/artikel/panther-erwarten-die-fischtown-pinguins-im-cfs/01a11bfb-6a27-79c4-8f44-ad8fe85a71eb</link>
-      <description>Auf ins vierte Wochenende der PENNY DEL-Saison 2026-27! Die Augsburger Panther treffen am Freitagabend im heimischen Curt-Frenzel-Stadion auf die Fischtown Pinguins.</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-erwarten-die-fischtown-pinguins-im-cfs/01a11bfb-6a27-79c4-8f44-ad8fe85a71eb</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a11bfb-6a27-79c4-8f44-ad8fe85a71eb.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 09 Oct 2026 09:00:00 +0200</pubDate>
-    </item>
     <item>
       <title>Shutout! Ancicka sichert AEV nächsten Heimsieg</title>
       <link>https://www.aev-panther.de/artikel/shutout-ancicka-sichert-aev-naechsten-heimsieg/01a121e5-0e0e-7c5f-a45b-476682ec0dc0</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/rund-900-fans-aus-iserlohn-im-cfs-erwartet/01a26071-a7aa-70ab-9a41-298c84d08dcf</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a26071-a7aa-70ab-9a41-298c84d08dcf.jpg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 10 Dec 2026 15:50:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Chancenlos in Köln</title>
+      <link>https://www.aev-panther.de/artikel/chancenlos-in-koeln/01a26687-d614-7d8d-aa00-8a3f8b0c28d1</link>
+      <description>Gebrauchter Abend für die Augsburger Panther in der PENNY DEL. Der AEV verlor bei den Kölner Haien deutlich mit 3:8. Die Tore für die Panther erzielten Mitch Hoelscher (25.), D.J. Busdeker (41.) und T…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/chancenlos-in-koeln/01a26687-d614-7d8d-aa00-8a3f8b0c28d1</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a26687-d614-7d8d-aa00-8a3f8b0c28d1.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 11 Dec 2026 21:55:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
